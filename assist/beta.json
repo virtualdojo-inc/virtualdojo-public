@@ -1,15 +1,15 @@
 {
-  "version": "0.9.0-beta.31",
-  "notes": "VirtualDojo Assist 0.9.0-beta.31",
-  "pub_date": "2026-12-23T14:58:45Z",
+  "version": "0.9.0-beta.32",
+  "notes": "VirtualDojo Assist 0.9.0-beta.32",
+  "pub_date": "2026-12-23T19:00:23Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTTFEUG1XKzNaY1JnMlp3U3pSWXU5cnkwUU5jaHRRNHVZcVBYRlZvVnZVMTU1WEswWDI5TUJid1A2MG1NcUQrcFg0T3lYSnNxdkNyVXgxbFo2N05YY3E0K0dBUnFNcmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM3MTkyCWZpbGU6VmlydHVhbERvam8gQXNzaXN0LmFwcC50YXIuZ3oKWTBRNDZXQ0R1MzJkdjh2ZDVVYlNVTURWWHRYd2JaclMrbkd5d09JaEh1aTFVVWlaRmkxVjNlU1FwSElpOVgrTWwxRzNsQ1dVUTFGdEtZS1V4UnNLQVE9PQo=",
-      "url": "https://github.com/virtualdojo-inc/virtualdojo-public/releases/download/assist-v0.9.0-beta.31/VirtualDojo.Assist.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTTFEUG1XKzNaY2ZCQmROaUhqYzZDUjBGMXFsQTcrYlhRT3lrNDZaQ0k0b0gzU1dqdStNeitBR0VOZjJyRFE2SVlPTEJ2dS9ENEVEZjY0eUw5bnQyd2xRSHlxZzZXSkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUxMTM3CWZpbGU6VmlydHVhbERvam8gQXNzaXN0LmFwcC50YXIuZ3oKY25XbmVRekpZalNQUjBhVVk3TVUrc3JtYmJDbWRwSzhjZ0N0bWpVN2oxOTVpaFFpYUdaNHlJQ0xHanRYa0NKRXQxZTFlNVdmcXI5N1JxNkNvTWJsQmc9PQo=",
+      "url": "https://github.com/virtualdojo-inc/virtualdojo-public/releases/download/assist-v0.9.0-beta.32/VirtualDojo.Assist.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTTFEUG1XKzNaY2NXZEQxWE10aGJraExNcnZBQTdmRGdYQVBlcGtsY3ZnSkE3YmpKRlRJbFpoejNEdFczUzZEWWdlTFpxTXVWWGMxeVNpWmRnQUtEaDRQcFN4aWdJbVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM3ODA5CWZpbGU6VmlydHVhbERvam8gQXNzaXN0XzAuOS4wLWJldGEuMzFfeDY0LXNldHVwLmV4ZQphZHlVNSsxeUd6MDQrdXd0NXZCdkJhNnBuN2c4VEhueFFyMW5YWG5VdEdyOUh6L3FyYjFlcDgxVmpUMEJHcTNqeWUzcThFTGtVdi9rc3FJaER3S3ZCdz09Cg==",
-      "url": "https://github.com/virtualdojo-inc/virtualdojo-public/releases/download/assist-v0.9.0-beta.31/VirtualDojo.Assist_0.9.0-beta.31_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTTFEUG1XKzNaY2RyVjBZamlzdnFBOFFQNmYzQmM2VkFpdWpSMW1lczFrOEJwdzFEK0k0TVhrWk53ZmdoRUtmcTZLYk1ndmgzcFZQQnJjejdFYUdiM2RPVG9qSXJXaFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUyMjcwCWZpbGU6VmlydHVhbERvam8gQXNzaXN0XzAuOS4wLWJldGEuMzJfeDY0LXNldHVwLmV4ZQp5NERBbEl5M1VaR3hIZWhyeVdsUUtEaUUydW1nSVRlQnNXbWN0TnBjTmNjMm1acXhMZXN6TW9UQ3V4SG8vRGYrMVhsS3N0ZUYyNE5vVlFWQjJXc1ZBdz09Cg==",
+      "url": "https://github.com/virtualdojo-inc/virtualdojo-public/releases/download/assist-v0.9.0-beta.32/VirtualDojo.Assist_0.9.0-beta.32_x64-setup.exe"
     }
   }
 }
